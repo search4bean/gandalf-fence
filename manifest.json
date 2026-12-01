@@ -1,0 +1,21 @@
+{
+  "name": "Gandalf Fence",
+  "short_name": "Gandalf Fence",
+  "description": "Wood, vinyl, aluminum and steel fences for Santa Barbara County.",
+  "start_url": "index.html",
+  "display": "browser",
+  "background_color": "#F6F3EB",
+  "theme_color": "#2A2C2B",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
