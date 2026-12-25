@@ -583,6 +583,6 @@ input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px
 .page-head:not(:has(.lede)) { padding-bottom: clamp(32px, 4vw, 48px); }
 /* Phones: bigger tap targets for the contact links and breadcrumbs. */
 @media (max-width: 859px) {
-  .areas dd > a[data-phone], .areas dd > a[data-email] { display: inline-block; padding: 10px 0; margin: -6px 0; }
+  .areas dd > a[href^="tel:"], .areas dd > a[href^="mailto:"] { display: inline-block; padding: 10px 0; margin: -6px 0; }
   .crumbs a { display: inline-block; padding: 12px 0; margin: -12px 0; }
 }
